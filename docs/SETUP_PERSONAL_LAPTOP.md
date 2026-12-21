@@ -139,7 +139,8 @@ An executing agent can verify the environment programmatically:
 3. **Voice dictation & trailing scrubber**:
    ```bash
    test -f ~/.talon/user/swett_talon/apps/iTerm2/voice_scrub.py && echo "voice_scrub.py OK"
-   grep -E "wonder|send it|let it rip" ~/.talon/user/swett_talon/apps/iTerm2/voice.talon
+   grep -E "wonder|ten four|let it rip" ~/.talon/user/swett_talon/apps/iTerm2/voice.talon
+   grep -E "send it" ~/.talon/user/swett_talon/core/modes/voice_actions.talon
    ```
 4. **Handoff & Snag**:
    ```bash
@@ -167,8 +168,9 @@ An executing agent can verify the environment programmatically:
 | **`talon wake`** / **`no cap`** / **`raptors`** | Wakes Talon speech engine | Speech status changes to listening |
 | **`drowse`** | Disables Talon speech | Speech status changes to sleeping |
 | **`wonder`** (in iTerm2) | Types `/voice dictate`, enters, and sleeps Talon | Terminal voice recording starts |
-| **`send it`** / **`ten four`** (in iTerm2) | Halts recording, polls terminal, scrubs trailing trigger keywords | Log prints `[voice_scrub] Scrubbed X chars` |
-| **`let it rip`** (in iTerm2) | Stops recording, scrubs trailing keywords, and presses Enter to submit | Prompt submits cleanly |
+| **`ten four`** (in iTerm2) | Halts recording, polls terminal, scrubs trailing trigger keywords (does not press Enter) | Log prints `[voice_scrub] Scrubbed X chars` |
+| **`send it`** (global, `mode: all`) | Presses Enter on its own | Active prompt/input submits |
+| **`let it rip`** / **`let her rip`** / **`letter rip`** (in iTerm2) | Stops recording, scrubs trailing keywords, and presses Enter to submit | Prompt submits cleanly |
 
 ---
 

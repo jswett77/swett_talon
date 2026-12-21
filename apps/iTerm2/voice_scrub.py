@@ -11,8 +11,8 @@ mod = Module()
 # Single keyword patterns for voice termination commands and common speech-to-text misrecognitions
 KEYWORDS = [
     r"10[-/: ]?0?4",                     # 10-4, 10:04, 10/4, 10 4, 104
-    r"10[- ]?for",                       # 10 for
-    r"ten[- ](?:four|4|for)",            # ten four, ten 4, ten for
+    r"10[- ]?(?:four|for)",              # 10 four, 10 for
+    r"ten[- ]?(?:four|4|for)",           # ten four, ten-four, ten 4, ten for, tenfour
     r"sen[dt][- ]it",                    # send it, send-it, sent it
     r"let[- ](?:it|her|'?er|a)[- ]rip",  # let it rip, let her rip, let'er rip
     r"letter[- ](?:rip|it|her)",         # letter rip, letter it, letter her

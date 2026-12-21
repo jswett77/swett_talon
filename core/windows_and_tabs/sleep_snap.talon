@@ -1,9 +1,9 @@
 mode: all
 -
-[window] (window next | next window | cycle window):
+[window] (window next | next window | cycle window | cycle next):
     user.sleep_window_next()
 
-[window] (window (last | previous) | (last | previous) window):
+[window] (window (last | previous) | (last | previous) window | cycle (last | previous)):
     user.sleep_window_previous()
 
 ^snap <user.window_snap_position>$:

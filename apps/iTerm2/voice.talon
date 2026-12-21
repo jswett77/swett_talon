@@ -5,10 +5,10 @@ app: iTerm2
 ^(wonder|wander)$:
   user.iterm_start_voice()
 
-ten four | send it:
+^ten four$:
   user.iterm_finish_voice_and_scrub(0)
 
-let it rip | let her rip | letter rip:
+^(let it rip | let her rip | letter rip)$:
   user.iterm_finish_voice_and_scrub(1)
 
 scrub tail | drop tail | chomp tail:
